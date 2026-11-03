@@ -43,11 +43,11 @@
     <text x="18" y="24" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="800" fill="#ff3366" letter-spacing="3">GAMING ACHIEVEMENTS PASSPORT</text>
 
     <!-- Player Name -->
-    <text x="0" y="100" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="64" font-weight="900" fill="#f0f6fc" letter-spacing="2">MohandL3G</text>
+    <text x="0" y="100" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="64" font-weight="900" fill="#f0f6fc" letter-spacing="2">MOHANDL3G</text>
 
     <!-- Subtitle Meta -->
     <text x="0" y="140" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="20" font-weight="700" fill="#8da4be">
-      Lv. 80   |   Day 665   <tspan fill="#ff3366">•</tspan>   Total Games: <tspan fill="#f0f6fc">839</tspan>   <tspan fill="#ff3366">•</tspan>   Unlocked: <tspan fill="#f0f6fc">3,569</tspan>
+      Hunter of Yharnam   •   Trophy Hunter   <tspan fill="#ff3366">•</tspan>   Total Games: <tspan fill="#f0f6fc">845</tspan>   <tspan fill="#ff3366">•</tspan>   Unlocked: <tspan fill="#f0f6fc">3,416</tspan>
     </text>
   </g>
 
@@ -57,7 +57,7 @@
              fill="#061c2e" stroke="#ff3366" stroke-width="3"/>
     <polygon points="6,24 24,6 176,6 194,24 194,136 176,154 24,154 6,136"
              fill="none" stroke="#5e0c24" stroke-width="1.5" opacity="0.8"/>
-    <text x="100" y="98" text-anchor="middle" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="74" font-weight="900" fill="#ff3366">88</text>
+    <text x="100" y="98" text-anchor="middle" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="74" font-weight="900" fill="#ff3366">86</text>
     <text x="100" y="136" text-anchor="middle" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="800" fill="#ff3366" letter-spacing="3">OVR</text>
   </g>
 
@@ -85,8 +85,8 @@
   <path d="M18 4H6v6c0 3.31 2.69 6 6 6s6-2.69 6-6V4z"/>
 </svg>
 </g>
-      <text x="65" y="24" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">Perfect Games</text>
-      <text x="65" y="65" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#f0f6fc">46 <tspan font-size="20" fill="#6a829e">/ 839</tspan></text>
+      <text x="65" y="24" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">Perfect Games (100%)</text>
+      <text x="65" y="65" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#f0f6fc">45 <tspan font-size="20" fill="#6a829e">/ 845</tspan></text>
     </g>
 
     <!-- Item 2: Completion Rate -->
@@ -98,7 +98,7 @@
 </svg>
 </g>
       <text x="65" y="24" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">Completion Rate</text>
-      <text x="65" y="65" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#ff3366">7.6%</text>
+      <text x="65" y="65" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#ff3366">7.5%</text>
     </g>
 
     <!-- Item 3: Total Achievements -->
@@ -110,7 +110,7 @@
 </svg>
 </g>
       <text x="65" y="24" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">Unlocked Achievements</text>
-      <text x="65" y="65" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#f0f6fc">3,569 <tspan font-size="20" fill="#6a829e">/ 47,016</tspan></text>
+      <text x="65" y="65" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#f0f6fc">3,416 <tspan font-size="20" fill="#6a829e">/ 45,763</tspan></text>
     </g>
 
     <!-- Item 4: In Progress Games -->
@@ -125,10 +125,10 @@
 </svg>
 </g>
       <text x="65" y="24" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">Games in Progress</text>
-      <text x="65" y="65" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#f0f6fc">105 <tspan font-size="20" fill="#6a829e">active</tspan></text>
+      <text x="65" y="65" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#f0f6fc">98 <tspan font-size="20" fill="#6a829e">active</tspan></text>
     </g>
 
-    <!-- Item 5: Steam Official -->
+    <!-- Item 5: Steam Achievements -->
     <g transform="translate(400, 195)">
       <g transform="translate(0, 10)" stroke="#ff3366" fill="none">
 <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -136,11 +136,11 @@
   <circle cx="14.5" cy="9.5" r="1.5" fill="currentColor"/>
 </svg>
 </g>
-      <text x="65" y="24" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">Steam Official Ach.</text>
-      <text x="65" y="65" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#f0f6fc">3,440 <tspan font-size="20" fill="#6a829e">/ 45,815</tspan></text>
+      <text x="65" y="24" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">Steam Achievements</text>
+      <text x="65" y="65" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#f0f6fc">3,392 <tspan font-size="20" fill="#6a829e">/ 45,723</tspan></text>
     </g>
 
-    <!-- Item 6: Local & Emulators -->
+    <!-- Item 6: PC Ports & Decomps -->
     <g transform="translate(770, 195)">
       <g transform="translate(0, 10)" stroke="#ff3366" fill="none">
 <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -149,22 +149,22 @@
   <polyline points="21 15 16 10 5 21"/>
 </svg>
 </g>
-      <text x="65" y="24" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">Ports &amp; Emulators</text>
-      <text x="65" y="65" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#f0f6fc">129 <tspan font-size="20" fill="#6a829e">/ 1,201</tspan></text>
+      <text x="65" y="24" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">PC Ports &amp; Decomps</text>
+      <text x="65" y="65" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#f0f6fc">24 <tspan font-size="20" fill="#6a829e">/ 40</tspan></text>
     </g>
   </g>
 
-  <!-- SECTION 2: ROSTER / STATS -->
+  <!-- SECTION 2: LIBRARY OVERVIEW / STATS -->
   <g transform="translate(45, 600)">
     <rect x="0" y="0" width="5" height="24" fill="#ff3366" rx="2"/>
-    <text x="18" y="19" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="20" font-weight="800" fill="#ff3366" letter-spacing="2">LIBRARY ROSTER</text>
+    <text x="18" y="19" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="20" font-weight="800" fill="#ff3366" letter-spacing="2">LIBRARY OVERVIEW</text>
 
     <!-- Panel Box -->
     <rect x="0" y="32" width="1110" height="135" rx="10" fill="#061929" stroke="#671329" stroke-width="2"/>
 
     <!-- Stat 1: Total Games -->
     <g transform="translate(45, 60)">
-      <text x="0" y="35" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="900" fill="#f0f6fc">839</text>
+      <text x="0" y="35" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="900" fill="#f0f6fc">845</text>
       <text x="0" y="68" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">Total Games</text>
     </g>
 
@@ -172,15 +172,15 @@
 
     <!-- Stat 2: Perfect 100% -->
     <g transform="translate(265, 60)">
-      <text x="0" y="35" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="900" fill="#ff3366">46</text>
-      <text x="0" y="68" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">100% Platinums</text>
+      <text x="0" y="35" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="900" fill="#ff3366">45</text>
+      <text x="0" y="68" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">Perfect Games</text>
     </g>
 
     <line x1="440" y1="52" x2="440" y2="145" stroke="#671329" stroke-width="1.5"/>
 
     <!-- Stat 3: Unlocked Ach -->
     <g transform="translate(485, 60)">
-      <text x="0" y="35" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="900" fill="#f0f6fc">3,569</text>
+      <text x="0" y="35" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="900" fill="#f0f6fc">3,416</text>
       <text x="0" y="68" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">Unlocked Ach.</text>
     </g>
 
@@ -193,7 +193,7 @@
   <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/>
 </svg>
 </g>
-      <text x="45" y="35" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="900" fill="#ff3366">105</text>
+      <text x="45" y="35" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="38" font-weight="900" fill="#ff3366">98</text>
       <text x="45" y="68" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">In Progress</text>
     </g>
 
@@ -201,14 +201,14 @@
 
     <!-- Stat 5: Locked -->
     <g transform="translate(945, 60)">
-      <text x="0" y="35" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#8da4be">43,447</text>
+      <text x="0" y="35" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="900" fill="#8da4be">42,347</text>
       <text x="0" y="68" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#8da4be">Locked Remaining</text>
     </g>
   </g>
 
-  <!-- FOOTER -->
+  <!-- CLEAN FOOTER -->
   <g transform="translate(55, 805)">
-    <text x="0" y="0" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="900" fill="#ff3366" letter-spacing="1">achievements.passport</text>
-    <text x="1090" y="0" text-anchor="end" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="500" fill="#6a829e">Make your own Passport at achievements.passport • Generated from PC Achievements</text>
+    <text x="0" y="0" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="900" fill="#ff3366" letter-spacing="2">ACHIEVEMENTS PASSPORT</text>
+    <text x="1090" y="0" text-anchor="end" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="600" fill="#6a829e">PASSPORT ID: MOHANDL3G • VERIFIED GAMING RECORD</text>
   </g>
 </svg>
