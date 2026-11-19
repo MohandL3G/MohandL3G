@@ -17,7 +17,7 @@ Just a guy who loves gaming 🎮
 
 ---
 
-<img width="100%" alt="MohandL3G Achievements Passport" src="images/TrophyVault.svg" />
+[![TrophyVault](https://trophyvault.mohandl3g.ly/api/passport.svg?theme=bloodborne&mode=passport)](https://trophyvault.mohandl3g.ly/)
 
 <img width="2400" height="1760" alt="MohandL3G Palworld" src="images/Palworld.webp" />
 
