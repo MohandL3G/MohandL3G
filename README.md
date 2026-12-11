@@ -17,6 +17,13 @@ Just a guy who loves gaming 🎮
 
 ---
 
+### Gaming Profiles
+
+[![TrophyVault Hub](https://img.shields.io/badge/TrophyVault-Gaming%20Hub-00f0ff?style=for-the-badge&logo=trophy&logoColor=white&labelColor=0d1117)](https://trophyvault.mohandl3g.ly/)
+[![Steam Profile](https://img.shields.io/badge/Steam-Profile-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561198423209668)
+[![completionist.me](https://img.shields.io/badge/completionist.me-Stats-ffd700?style=for-the-badge&labelColor=161b22)](https://completionist.me/steam/profile/76561198423209668)
+[![RecompLauncher](https://img.shields.io/badge/RecompLauncher-MohandL3G-00ff88?style=for-the-badge&labelColor=0d1117)](https://recomplauncher.com/achievements/u/MohandL3G)
+
 [![TrophyVault](https://trophyvault.mohandl3g.ly/api/passport.svg?theme=bloodborne&mode=passport)](https://trophyvault.mohandl3g.ly/)
 
 <img width="2400" height="1760" alt="MohandL3G Palworld" src="images/Palworld.webp" />
